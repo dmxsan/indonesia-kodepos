@@ -1,0 +1,18 @@
+KDEPUM,province,regency,subdistrict,village,reason,candidate_count,live_directory_candidates,candidate_name_source,administrative_evidence_url,postcode_source,fallback_postcode
+12.06.04.2034,Sumatera Utara,Karo,Tigapanah,Sukameriah,relocated_village_postcode_needs_confirmation,0,[],,https://jdih.karokab.go.id/jdih/document/515,relocated_unconfirmed,
+12.06.04.2035,Sumatera Utara,Karo,Tigapanah,Bekerah,relocated_village_postcode_needs_confirmation,0,[],,https://jdih.karokab.go.id/jdih/document/515,relocated_unconfirmed,
+12.06.04.2036,Sumatera Utara,Karo,Tigapanah,Simacem,relocated_village_postcode_needs_confirmation,0,[],,https://jdih.karokab.go.id/jdih/document/515,relocated_unconfirmed,
+14.71.12.1009,Riau,Kota Pekanbaru,Rumbai,Sri Meranti,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,28261
+14.71.12.1010,Riau,Kota Pekanbaru,Rumbai,Palas,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,28264
+14.71.12.1011,Riau,Kota Pekanbaru,Rumbai,Umban Sari,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,28265
+16.03.11.2009,Sumatera Selatan,Muara Enim,Ujan Mas,Ujan Mas Ulu,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,31351
+21.04.09.1004,Kepulauan Riau,Lingga,Singkep Selatan,Berlian,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,29878
+73.24.06.2017,Sulawesi Selatan,Luwu Timur,Wotu,Arolipu,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,92971
+93.02.17.2006,Papua Selatan,Boven Digoel,Ninati,Yetetko,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,99664
+93.04.10.2001,Papua Selatan,Asmat,Unir Sirau,Komor,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,99778
+96.01.29.2005,Papua Barat Daya,Sorong,Botain,Botain,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98433
+96.04.18.2006,Papua Barat Daya,Tambrauw,Tobouw,Resye,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98474
+96.04.23.2010,Papua Barat Daya,Tambrauw,Kebar Timur,Barona,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98372
+96.04.28.2012,Papua Barat Daya,Tambrauw,Kasi,Meyomnar,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98383
+96.04.29.2002,Papua Barat Daya,Tambrauw,Selemkai,Malayauw,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98447
+96.04.29.2003,Papua Barat Daya,Tambrauw,Selemkai,Klasbon,no_keyed_alias_match,0,[],,,fallback_code_table_unverified,98447
