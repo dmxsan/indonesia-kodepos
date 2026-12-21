@@ -4,6 +4,9 @@
 
 A village postcode lookup keyed by `KDEPUM`, the Kemendagri code for a desa or kelurahan. The lookup uses the same village identifiers as the companion [Indonesia Administrative Boundaries `v2026.06` release](https://github.com/dmxsan/indonesia-admin-boundaries/releases/tag/v2026.06). Join on `KDEPUM` to add a postcode to a feature in that release. Keep both codes as strings.
 
+- **Pinned Release:** Download versioned files and `SHA256SUMS.txt` from [Release `v2026.12`](https://github.com/dmxsan/indonesia-kodepos/releases/tag/v2026.12).
+- **Interactive Search:** Look up villages and postcodes on the map in [XLab Boundary Explorer](https://lab.dmxsan.dev/indo-boundaries/).
+
 | File | Contents |
 | --- | --- |
 | [CSV](data/kodepos.csv) | 83,529 village codes with locality names, postcode, and source |
@@ -11,6 +14,22 @@ A village postcode lookup keyed by `KDEPUM`, the Kemendagri code for a desa or k
 | [Audit](audit/KODEPOS-AUDIT.md) | Match methods, province totals, and the unresolved queue |
 
 The Pos Indonesia directory supports 83,512 of the matches. The other 17 include 14 unverified community-table values and three blank postcodes for relocated villages. Check `postcode_source` before using either file. The check date records when the directory was consulted. Effective dates for individual postcode assignments are unknown. Confirm the full address with [Pos Indonesia](https://kodepos.posindonesia.co.id/) before mailing.
+
+## Join Example
+
+Join `indonesia-kodepos-v2026.12.csv` to a `05-villages` GeoJSON from `indonesia-admin-boundaries` using `KDEPUM` as a string:
+
+```python
+import geopandas as gpd
+import pandas as pd
+
+villages = gpd.read_file("Kota_Surakarta.geojson")
+postcodes = pd.read_csv(
+    "https://github.com/dmxsan/indonesia-kodepos/releases/download/v2026.12/indonesia-kodepos-v2026.12.csv",
+    dtype={"KDEPUM": str, "postcode": str},
+)
+joined = villages.merge(postcodes[["KDEPUM", "postcode", "postcode_source"]], on="KDEPUM", how="left")
+```
 
 ## Rebuild
 

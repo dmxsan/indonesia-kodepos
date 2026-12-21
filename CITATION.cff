@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it along with the companion indonesia-admin-boundaries release and Pos Indonesia source directory."
+type: dataset
+title: "Indonesia Kodepos (BIG v2026.06 Compatible)"
+abstract: "Indonesian village postcode lookup keyed by KDEPUM across 83,529 villages, aligned with the indonesia-admin-boundaries v2026.06 release and audited against the Pos Indonesia directory."
+authors:
+  - family-names: Ichsan
+    given-names: Dimas Maulana
+    website: "https://dmxsan.dev"
+repository-code: "https://github.com/dmxsan/indonesia-kodepos"
+url: "https://github.com/dmxsan/indonesia-kodepos/releases/tag/v2026.12"
+version: "v2026.12"
+date-released: 2026-12-21
+keywords:
+  - indonesia
+  - kodepos
+  - postal-code
+  - kdepum
+  - villages
+  - kemendagri
