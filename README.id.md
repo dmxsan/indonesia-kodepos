@@ -13,7 +13,7 @@ Data kode pos desa dan kelurahan dengan `KDEPUM` sebagai pengenal wilayah. Kode 
 | [JSON](data/kodepos.json) | Kode pos dan sumber berdasarkan `KDEPUM` |
 | [Audit](audit/KODEPOS-AUDIT.md) | Metode pencocokan, rekap provinsi, dan daftar kasus yang belum selesai |
 
-Direktori Pos Indonesia mendukung 83.512 hasil pencocokan. Dari 17 sisanya, 14 memakai nilai dari tabel komunitas yang belum terverifikasi dan tiga desa relokasi masih memiliki kode pos kosong. Periksa `postcode_source` sebelum menggunakan data. Tanggal pengecekan menunjukkan waktu akses ke direktori. Tanggal mulai berlaku untuk masing-masing kode pos belum diketahui. Untuk pengiriman, konfirmasikan alamat lengkap ke [Pos Indonesia](https://kodepos.posindonesia.co.id/).
+Direktori Pos Indonesia mendukung 83.513 hasil pencocokan. Dari 16 sisanya, 13 memakai nilai dari tabel komunitas yang belum terverifikasi dan tiga desa relokasi masih memiliki kode pos kosong. Periksa `postcode_source` sebelum menggunakan data. Tanggal pengecekan menunjukkan waktu akses ke direktori. Tanggal mulai berlaku untuk masing-masing kode pos belum diketahui. Untuk pengiriman, konfirmasikan alamat lengkap ke [Pos Indonesia](https://kodepos.posindonesia.co.id/).
 
 ## Contoh Penggabungan
 

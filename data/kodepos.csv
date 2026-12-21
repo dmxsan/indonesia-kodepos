@@ -78498,7 +78498,7 @@ KDEPUM,province,regency,subdistrict,village,postcode,postcode_source
 93.02.17.2003,Papua Selatan,Boven Digoel,Ninati,Kawaktembut,99664,pos_indonesia_exact
 93.02.17.2004,Papua Selatan,Boven Digoel,Ninati,Tembutka,99664,pos_indonesia_exact
 93.02.17.2005,Papua Selatan,Boven Digoel,Ninati,Timka,99664,pos_indonesia_exact
-93.02.17.2006,Papua Selatan,Boven Digoel,Ninati,Yetetko,99664,fallback_code_table_unverified
+93.02.17.2006,Papua Selatan,Boven Digoel,Ninati,Yetetko,99664,pos_indonesia_documented_alias
 93.02.18.2001,Papua Selatan,Boven Digoel,Sesnuk,Sesnuk,99662,pos_indonesia_exact
 93.02.18.2002,Papua Selatan,Boven Digoel,Sesnuk,Anggamburan,99662,pos_indonesia_exact
 93.02.18.2003,Papua Selatan,Boven Digoel,Sesnuk,Kanggup,99662,pos_indonesia_exact

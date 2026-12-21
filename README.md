@@ -13,7 +13,7 @@ A village postcode lookup keyed by `KDEPUM`, the Kemendagri code for a desa or k
 | [JSON](data/kodepos.json) | Postcode and source indexed by `KDEPUM` |
 | [Audit](audit/KODEPOS-AUDIT.md) | Match methods, province totals, and the unresolved queue |
 
-The Pos Indonesia directory supports 83,512 of the matches. The other 17 include 14 unverified community-table values and three blank postcodes for relocated villages. Check `postcode_source` before using either file. The check date records when the directory was consulted. Effective dates for individual postcode assignments are unknown. Confirm the full address with [Pos Indonesia](https://kodepos.posindonesia.co.id/) before mailing.
+The Pos Indonesia directory supports 83,513 of the matches. The other 16 include 13 unverified community-table values and three blank postcodes for relocated villages. Check `postcode_source` before using either file. The check date records when the directory was consulted. Effective dates for individual postcode assignments are unknown. Confirm the full address with [Pos Indonesia](https://kodepos.posindonesia.co.id/) before mailing.
 
 ## Join Example
 
