@@ -44,3 +44,9 @@ python3 scripts/build.py catalog.json simplified_04-subdistricts_05-villages.zip
 ```
 
 The build applies the reviewed rows in `audit/kodepos-formatting-review.csv` and uses the pinned capture for the original locality-name matches. The audit records the evidence used for manual decisions.
+
+## Verify a village postcode join
+
+Run `python3 -m unittest discover -s tests -v` from the repository root with Python 3.10 or later. No third-party packages are required.
+
+The check joins all CSV village codes to the JSON index. Keude Bakongan must resolve to 23773. A relocated village must retain its unconfirmed status and null postcode. An unknown code must have no match. Expect one passing test. A mismatch identifies the village code or the unmatched file.
